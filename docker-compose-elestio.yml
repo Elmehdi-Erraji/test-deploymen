@@ -2,7 +2,9 @@ version: '3.8'
 
 services:
   app:
-    build: .
+    build:
+      context: https://github.com/Elmehdi-Erraji/test-deploymen
+      dockerfile: Dockerfile
     environment:
       SPRING_PROFILES_ACTIVE: production
       DB_HOST: ${DB_HOST}

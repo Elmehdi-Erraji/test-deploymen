@@ -1,3 +1,11 @@
+FROM maven:3.9.5-eclipse-temurin-17 AS build
+
+WORKDIR /app
+COPY pom.xml .
+RUN mvn dependency:go-offline -B
+COPY src ./src
+RUN mvn clean package -DskipTests -B
+
 FROM eclipse-temurin:17-jre-alpine
 
 WORKDIR /app
@@ -5,12 +13,10 @@ WORKDIR /app
 # Install wget for health checks
 RUN apk add --no-cache wget
 
-# Create logs directory and user
 RUN mkdir -p /app/logs
 RUN addgroup -g 1001 -S databank && adduser -S databank -u 1001
 
-# Copy the pre-built JAR file (you'll upload this)
-COPY Databank-1.0-SNAPSHOT.jar app.jar
+COPY --from=build /app/target/Databank-1.0-SNAPSHOT.jar app.jar
 RUN chown -R databank:databank /app
 
 USER databank
