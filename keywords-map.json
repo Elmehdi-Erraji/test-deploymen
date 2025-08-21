@@ -1,0 +1,408 @@
+{
+  "keywordCategories": {
+    "managementLevel": {
+      "name": "Management Level",
+      "slug": "management-level",
+      "icon": "👔",
+      "type": "single-select",
+      "keywords": [
+        {
+          "id": "entry",
+          "name": "Entry",
+          "slug": "entry",
+          "count": 15420,
+          "aliases": ["junior", "associate", "trainee", "intern"]
+        },
+        {
+          "id": "mid",
+          "name": "Mid",
+          "slug": "mid",
+          "count": 8940,
+          "aliases": ["mid-level", "intermediate", "specialist"]
+        },
+        {
+          "id": "senior",
+          "name": "Senior",
+          "slug": "senior",
+          "count": 12650,
+          "aliases": ["senior-level", "lead", "principal"]
+        },
+        {
+          "id": "director",
+          "name": "Director",
+          "slug": "director",
+          "count": 3240,
+          "aliases": ["director-level", "head-of"]
+        },
+        {
+          "id": "vp",
+          "name": "VP",
+          "slug": "vp",
+          "count": 1580,
+          "aliases": ["vice-president", "vice president", "vp-level"]
+        },
+        {
+          "id": "head",
+          "name": "Head",
+          "slug": "head",
+          "count": 2890,
+          "aliases": ["department-head", "team-head"]
+        },
+        {
+          "id": "manager",
+          "name": "Manager",
+          "slug": "manager",
+          "count": 9870,
+          "aliases": ["mgr", "team-manager", "project-manager"]
+        },
+        {
+          "id": "executive",
+          "name": "Executive",
+          "slug": "executive",
+          "count": 4560,
+          "aliases": ["c-level", "ceo", "cto", "cfo", "cmo"]
+        },
+        {
+          "id": "entry-level",
+          "name": "Entry Level",
+          "slug": "entry-level",
+          "count": 7890,
+          "aliases": ["entry-position", "graduate", "new-grad"]
+        },
+        {
+          "id": "intern",
+          "name": "Intern",
+          "slug": "intern",
+          "count": 2340,
+          "aliases": ["internship", "student", "co-op"]
+        }
+      ]
+    },
+    "departmentJobFunction": {
+      "name": "Department & Job Function",
+      "slug": "department-job-function",
+      "icon": "🏢",
+      "type": "multi-select",
+      "categories": [
+        {
+          "id": "c-suite",
+          "name": "C-Suite",
+          "slug": "c-suite",
+          "icon": "🏆",
+          "keywords": [
+            {"id": "executive", "name": "Executive", "slug": "executive", "count": 4560},
+            {"id": "finance-executive", "name": "Finance Executive", "slug": "finance-executive", "count": 890},
+            {"id": "founder", "name": "Founder", "slug": "founder", "count": 1240},
+            {"id": "human-resources-executive", "name": "Human Resources Executive", "slug": "human-resources-executive", "count": 670}
+          ]
+        },
+        {
+          "id": "information-technology",
+          "name": "Information Technology",
+          "slug": "information-technology",
+          "icon": "💻",
+          "keywords": [
+            {"id": "legal-executive", "name": "Legal Executive", "slug": "legal-executive", "count": 450},
+            {"id": "marketing-executive", "name": "Marketing Executive", "slug": "marketing-executive", "count": 780},
+            {"id": "medical-health-executive", "name": "Medical & Health Executive", "slug": "medical-health-executive", "count": 320},
+            {"id": "operations-executive", "name": "Operations Executive", "slug": "operations-executive", "count": 690},
+            {"id": "sales-leader", "name": "Sales Leader", "slug": "sales-leader", "count": 1240}
+          ]
+        },
+        {
+          "id": "product",
+          "name": "Product",
+          "slug": "product",
+          "icon": "📦",
+          "keywords": [
+            {"id": "product-development", "name": "Product Development", "slug": "product-development", "count": 2340},
+            {"id": "product-management", "name": "Product Management", "slug": "product-management", "count": 1890}
+          ]
+        },
+        {
+          "id": "engineering-technical",
+          "name": "Engineering & Technical",
+          "slug": "engineering-technical",
+          "icon": "⚙️",
+          "keywords": [
+            {"id": "artificial-intelligence", "name": "Artificial Intelligence / Machine Learning", "slug": "artificial-intelligence", "count": 1560},
+            {"id": "bioengineering", "name": "Bioengineering", "slug": "bioengineering", "count": 340},
+            {"id": "biomedical", "name": "Biomedical", "slug": "biomedical", "count": 290},
+            {"id": "business-intelligence", "name": "Business Intelligence", "slug": "business-intelligence", "count": 780},
+            {"id": "chemical-engineering", "name": "Chemical Engineering", "slug": "chemical-engineering", "count": 450},
+            {"id": "cloud-mobility", "name": "Cloud / Mobility", "slug": "cloud-mobility", "count": 2340},
+            {"id": "data-science", "name": "Data Science", "slug": "data-science", "count": 1890},
+            {"id": "devops", "name": "DevOps", "slug": "devops", "count": 1670},
+            {"id": "digital-transformation", "name": "Digital Transformation", "slug": "digital-transformation", "count": 980},
+            {"id": "emerging-technology", "name": "Emerging Technology / Innovation", "slug": "emerging-technology", "count": 560},
+            {"id": "energy-infrastructure", "name": "Energy / Infrastructure", "slug": "energy-infrastructure", "count": 670},
+            {"id": "environmental-technical", "name": "Environmental / Technical", "slug": "environmental-technical", "count": 890},
+            {"id": "industrial-engineering", "name": "Industrial Engineering", "slug": "industrial-engineering", "count": 1240},
+            {"id": "mechanics", "name": "Mechanics", "slug": "mechanics", "count": 780},
+            {"id": "mobile-development", "name": "Mobile Development", "slug": "mobile-development", "count": 1340},
+            {"id": "project-management", "name": "Project Management", "slug": "project-management", "count": 3450},
+            {"id": "research-development", "name": "Research & Development", "slug": "research-development", "count": 2890},
+            {"id": "scrum-master-agile", "name": "Scrum Master / Agile Coach", "slug": "scrum-master-agile", "count": 890},
+            {"id": "software-development", "name": "Software Development", "slug": "software-development", "count": 4560},
+            {"id": "support-technical", "name": "Support / Technical Services", "slug": "support-technical", "count": 1670},
+            {"id": "technical", "name": "Technical", "slug": "technical", "count": 2340},
+            {"id": "technology-operations", "name": "Technology Operations", "slug": "technology-operations", "count": 1890},
+            {"id": "test-quality-assurance", "name": "Test / Quality Assurance", "slug": "test-quality-assurance", "count": 1230},
+            {"id": "ui-ux", "name": "UI / UX", "slug": "ui-ux", "count": 980},
+            {"id": "web-development", "name": "Web Development", "slug": "web-development", "count": 2340}
+          ]
+        },
+        {
+          "id": "design",
+          "name": "Design",
+          "slug": "design",
+          "icon": "🎨",
+          "keywords": [
+            {"id": "art-design", "name": "Art / Design", "slug": "art-design", "count": 890},
+            {"id": "product-ux-design", "name": "Product or UX / Design", "slug": "product-ux-design", "count": 1240},
+            {"id": "creative-visual-brand", "name": "Creative / Visual / Brand Design", "slug": "creative-visual-brand", "count": 670}
+          ]
+        },
+        {
+          "id": "education",
+          "name": "Education",
+          "slug": "education",
+          "icon": "🎓",
+          "keywords": [
+            {"id": "teacher", "name": "Teacher", "slug": "teacher", "count": 2340},
+            {"id": "principal", "name": "Principal", "slug": "principal", "count": 450},
+            {"id": "superintendent", "name": "Superintendent", "slug": "superintendent", "count": 120},
+            {"id": "academic", "name": "Academic", "slug": "academic", "count": 890}
+          ]
+        },
+        {
+          "id": "finance",
+          "name": "Finance",
+          "slug": "finance",
+          "icon": "💰",
+          "keywords": [
+            {"id": "accounting", "name": "Accounting", "slug": "accounting", "count": 2890},
+            {"id": "finance", "name": "Finance", "slug": "finance", "count": 3450},
+            {"id": "corporate-planning-analysis", "name": "Corporate Planning & Analysis", "slug": "corporate-planning-analysis", "count": 670},
+            {"id": "financial-reporting", "name": "Financial Reporting", "slug": "financial-reporting", "count": 890},
+            {"id": "financial-strategy", "name": "Financial Strategy", "slug": "financial-strategy", "count": 560},
+            {"id": "financial-systems", "name": "Financial Systems", "slug": "financial-systems", "count": 340},
+            {"id": "internal-audit-control", "name": "Internal Audit & Control", "slug": "internal-audit-control", "count": 780},
+            {"id": "investor-relations", "name": "Investor Relations", "slug": "investor-relations", "count": 230},
+            {"id": "mergers-acquisitions", "name": "Mergers & Acquisitions", "slug": "mergers-acquisitions", "count": 450},
+            {"id": "real-estate-finance", "name": "Real Estate Finance", "slug": "real-estate-finance", "count": 340},
+            {"id": "financial-risk", "name": "Financial Risk", "slug": "financial-risk", "count": 670},
+            {"id": "shared-services", "name": "Shared Services", "slug": "shared-services", "count": 890},
+            {"id": "sourcing-procurement", "name": "Sourcing / Procurement", "slug": "sourcing-procurement", "count": 1240},
+            {"id": "tax", "name": "Tax", "slug": "tax", "count": 560},
+            {"id": "treasury", "name": "Treasury", "slug": "treasury", "count": 340}
+          ]
+        },
+        {
+          "id": "human-resources",
+          "name": "Human Resources",
+          "slug": "human-resources",
+          "icon": "👥",
+          "keywords": [
+            {"id": "compensation-benefits", "name": "Compensation & Benefits", "slug": "compensation-benefits", "count": 890},
+            {"id": "culture-diversity-inclusion", "name": "Culture, Diversity & Inclusion", "slug": "culture-diversity-inclusion", "count": 670},
+            {"id": "employee-labor-relations", "name": "Employee & Labor Relations", "slug": "employee-labor-relations", "count": 450},
+            {"id": "health-safety", "name": "Health & Safety", "slug": "health-safety", "count": 780},
+            {"id": "human-resource", "name": "Human Resource", "slug": "human-resource", "count": 2340},
+            {"id": "information-systems", "name": "Information Systems", "slug": "information-systems", "count": 560},
+            {"id": "human-resources", "name": "Human Resources", "slug": "human-resources", "count": 3450},
+            {"id": "hr-business-partner", "name": "HR Business Partner", "slug": "hr-business-partner", "count": 1240},
+            {"id": "learning-development", "name": "Learning & Development", "slug": "learning-development", "count": 1890},
+            {"id": "organizational-development", "name": "Organizational Development", "slug": "organizational-development", "count": 670},
+            {"id": "recruiting-talent-acquisition", "name": "Recruiting & Talent Acquisition", "slug": "recruiting-talent-acquisition", "count": 2890},
+            {"id": "talent-management", "name": "Talent Management", "slug": "talent-management", "count": 1670},
+            {"id": "workforce-management", "name": "Workforce Management", "slug": "workforce-management", "count": 890},
+            {"id": "people-operations", "name": "People Operations", "slug": "people-operations", "count": 560}
+          ]
+        },
+        {
+          "id": "information-technology-detailed",
+          "name": "Information Technology",
+          "slug": "information-technology-detailed",
+          "icon": "💻",
+          "keywords": [
+            {"id": "application-development", "name": "Application Development", "slug": "application-development", "count": 2340},
+            {"id": "business-service-management", "name": "Business Service Management / ITSM", "slug": "business-service-management", "count": 890},
+            {"id": "collaboration-web-app", "name": "Collaboration & Web App", "slug": "collaboration-web-app", "count": 1240},
+            {"id": "data-center", "name": "Data Center", "slug": "data-center", "count": 670},
+            {"id": "data-warehouse", "name": "Data Warehouse", "slug": "data-warehouse", "count": 1890},
+            {"id": "database-administration", "name": "Database Administration", "slug": "database-administration", "count": 1560},
+            {"id": "ecommerce-development", "name": "eCommerce Development", "slug": "ecommerce-development", "count": 780},
+            {"id": "enterprise-architecture", "name": "Enterprise Architecture", "slug": "enterprise-architecture", "count": 450},
+            {"id": "help-desk-desktop", "name": "Help Desk / Desktop Services", "slug": "help-desk-desktop", "count": 1670},
+            {"id": "hr-financial-erp", "name": "HR / Financial / ERP Systems", "slug": "hr-financial-erp", "count": 890},
+            {"id": "information-security", "name": "Information Security", "slug": "information-security", "count": 2890},
+            {"id": "information-technology", "name": "Information Technology", "slug": "information-technology", "count": 4560},
+            {"id": "infrastructure", "name": "Infrastructure", "slug": "infrastructure", "count": 2340},
+            {"id": "it-asset-management", "name": "IT Asset Management", "slug": "it-asset-management", "count": 560},
+            {"id": "it-audit-compliance", "name": "IT Audit / IT Compliance", "slug": "it-audit-compliance", "count": 670},
+            {"id": "it-operations", "name": "IT Operations", "slug": "it-operations", "count": 1890},
+            {"id": "it-procurement", "name": "IT Procurement", "slug": "it-procurement", "count": 340},
+            {"id": "it-strategy", "name": "IT Strategy", "slug": "it-strategy", "count": 780},
+            {"id": "it-training", "name": "IT Training", "slug": "it-training", "count": 450},
+            {"id": "networking", "name": "Networking", "slug": "networking", "count": 1670},
+            {"id": "project-program-management", "name": "Project & Program Management", "slug": "project-program-management", "count": 2340},
+            {"id": "quality-assurance", "name": "Quality Assurance", "slug": "quality-assurance", "count": 1240},
+            {"id": "retail-store-systems", "name": "Retail / Store Systems", "slug": "retail-store-systems", "count": 890},
+            {"id": "servers", "name": "Servers", "slug": "servers", "count": 1560},
+            {"id": "storage-disaster-recovery", "name": "Storage & Disaster Recovery", "slug": "storage-disaster-recovery", "count": 670},
+            {"id": "telecommunications", "name": "Telecommunications", "slug": "telecommunications", "count": 1240},
+            {"id": "virtualization", "name": "Virtualization", "slug": "virtualization", "count": 890}
+          ]
+        },
+        {
+          "id": "legal",
+          "name": "Legal",
+          "slug": "legal",
+          "icon": "⚖️",
+          "keywords": [
+            {"id": "acquisitions", "name": "Acquisitions", "slug": "acquisitions", "count": 450},
+            {"id": "compliance", "name": "Compliance", "slug": "compliance", "count": 1890},
+            {"id": "contracts", "name": "Contracts", "slug": "contracts", "count": 1240},
+            {"id": "corporate-secretary", "name": "Corporate Secretary", "slug": "corporate-secretary", "count": 340},
+            {"id": "ediscovery", "name": "eDiscovery", "slug": "ediscovery", "count": 230},
+            {"id": "ethics", "name": "Ethics", "slug": "ethics", "count": 560},
+            {"id": "governance", "name": "Governance", "slug": "governance", "count": 780},
+            {"id": "government-affairs-regulatory", "name": "Government Affairs & Regulatory Law", "slug": "government-affairs-regulatory", "count": 670},
+            {"id": "intellectual-property-patent", "name": "Intellectual Property & Patent", "slug": "intellectual-property-patent", "count": 890},
+            {"id": "labor-employment", "name": "Labor & Employment", "slug": "labor-employment", "count": 1560},
+            {"id": "lawyer-attorney", "name": "Lawyer / Attorney", "slug": "lawyer-attorney", "count": 2340},
+            {"id": "legal", "name": "Legal", "slug": "legal", "count": 3450},
+            {"id": "legal-counsel", "name": "Legal Counsel", "slug": "legal-counsel", "count": 1890},
+            {"id": "legal-operations", "name": "Legal Operations", "slug": "legal-operations", "count": 670},
+            {"id": "litigation", "name": "Litigation", "slug": "litigation", "count": 1240},
+            {"id": "privacy", "name": "Privacy", "slug": "privacy", "count": 780}
+          ]
+        },
+        {
+          "id": "marketing",
+          "name": "Marketing",
+          "slug": "marketing",
+          "icon": "📢",
+          "keywords": [
+            {"id": "advertising", "name": "Advertising", "slug": "advertising", "count": 1890},
+            {"id": "brand-management", "name": "Brand Management", "slug": "brand-management", "count": 1240},
+            {"id": "content-marketing", "name": "Content Marketing", "slug": "content-marketing", "count": 1560},
+            {"id": "customer-experience", "name": "Customer Experience", "slug": "customer-experience", "count": 2340},
+            {"id": "customer-marketing", "name": "Customer Marketing", "slug": "customer-marketing", "count": 890},
+            {"id": "demand-generation", "name": "Demand Generation", "slug": "demand-generation", "count": 1670},
+            {"id": "digital-marketing", "name": "Digital Marketing", "slug": "digital-marketing", "count": 2890},
+            {"id": "ecommerce-marketing", "name": "eCommerce Marketing", "slug": "ecommerce-marketing", "count": 780},
+            {"id": "event-marketing", "name": "Event Marketing", "slug": "event-marketing", "count": 670},
+            {"id": "field-marketing", "name": "Field Marketing", "slug": "field-marketing", "count": 890},
+            {"id": "lead-generation", "name": "Lead Generation", "slug": "lead-generation", "count": 1340},
+            {"id": "marketing", "name": "Marketing", "slug": "marketing", "count": 4560},
+            {"id": "marketing-analytics-insights", "name": "Marketing Analytics / Insights", "slug": "marketing-analytics-insights", "count": 1240},
+            {"id": "marketing-communications", "name": "Marketing Communications", "slug": "marketing-communications", "count": 1890},
+            {"id": "marketing-operations", "name": "Marketing Operations", "slug": "marketing-operations", "count": 1560},
+            {"id": "product-marketing", "name": "Product Marketing", "slug": "product-marketing", "count": 2340},
+            {"id": "public-relations", "name": "Public Relations", "slug": "public-relations", "count": 1670},
+            {"id": "search-engine-optimization", "name": "Search Engine Optimization / Pay Per Click", "slug": "search-engine-optimization", "count": 1890},
+            {"id": "social-media-marketing", "name": "Social Media Marketing", "slug": "social-media-marketing", "count": 2340},
+            {"id": "strategic-communications", "name": "Strategic Communications", "slug": "strategic-communications", "count": 890},
+            {"id": "technical-marketing", "name": "Technical Marketing", "slug": "technical-marketing", "count": 670}
+          ]
+        },
+        {
+          "id": "medical-health",
+          "name": "Medical & Health",
+          "slug": "medical-health",
+          "icon": "🏥",
+          "keywords": [
+            {"id": "anesthesiology", "name": "Anesthesiology", "slug": "anesthesiology", "count": 340},
+            {"id": "chiropractic", "name": "Chiropractic", "slug": "chiropractic", "count": 230},
+            {"id": "clinical-systems", "name": "Clinical Systems", "slug": "clinical-systems", "count": 560},
+            {"id": "dentistry", "name": "Dentistry", "slug": "dentistry", "count": 890},
+            {"id": "dermatology", "name": "Dermatology", "slug": "dermatology", "count": 450},
+            {"id": "doctors-physicians", "name": "Doctors / Physicians", "slug": "doctors-physicians", "count": 2340},
+            {"id": "epidemiology", "name": "Epidemiology", "slug": "epidemiology", "count": 340},
+            {"id": "first-responder", "name": "First Responder", "slug": "first-responder", "count": 670},
+            {"id": "infectious-disease", "name": "Infectious Disease", "slug": "infectious-disease", "count": 450},
+            {"id": "medical-administration", "name": "Medical Administration", "slug": "medical-administration", "count": 1240},
+            {"id": "medical-education-training", "name": "Medical Education & Training", "slug": "medical-education-training", "count": 780},
+            {"id": "medical-research", "name": "Medical Research", "slug": "medical-research", "count": 1560},
+            {"id": "medicine", "name": "Medicine", "slug": "medicine", "count": 3450},
+            {"id": "neurology", "name": "Neurology", "slug": "neurology", "count": 670},
+            {"id": "nursing", "name": "Nursing", "slug": "nursing", "count": 2890},
+            {"id": "nutrition-dietetics", "name": "Nutrition & Dietetics", "slug": "nutrition-dietetics", "count": 560},
+            {"id": "obstetrics-gynecology", "name": "Obstetrics / Gynecology", "slug": "obstetrics-gynecology", "count": 780},
+            {"id": "oncology", "name": "Oncology", "slug": "oncology", "count": 890},
+            {"id": "ophthalmology", "name": "Ophthalmology", "slug": "ophthalmology", "count": 450},
+            {"id": "optometry", "name": "Optometry", "slug": "optometry", "count": 340},
+            {"id": "orthopedics", "name": "Orthopedics", "slug": "orthopedics", "count": 670},
+            {"id": "pathology", "name": "Pathology", "slug": "pathology", "count": 560},
+            {"id": "pediatrics", "name": "Pediatrics", "slug": "pediatrics", "count": 890},
+            {"id": "pharmacy", "name": "Pharmacy", "slug": "pharmacy", "count": 1240},
+            {"id": "physical-therapy", "name": "Physical Therapy", "slug": "physical-therapy", "count": 1560},
+            {"id": "psychiatry", "name": "Psychiatry", "slug": "psychiatry", "count": 780},
+            {"id": "psychology", "name": "Psychology", "slug": "psychology", "count": 1340},
+            {"id": "public-health", "name": "Public Health", "slug": "public-health", "count": 1890},
+            {"id": "radiology", "name": "Radiology", "slug": "radiology", "count": 670},
+            {"id": "social-work", "name": "Social Work", "slug": "social-work", "count": 1240}
+          ]
+        },
+        {
+          "id": "operations",
+          "name": "Operations",
+          "slug": "operations",
+          "icon": "⚙️",
+          "keywords": [
+            {"id": "call-center", "name": "Call Center", "slug": "call-center", "count": 1890},
+            {"id": "construction", "name": "Construction", "slug": "construction", "count": 2340},
+            {"id": "corporate-strategy", "name": "Corporate Strategy", "slug": "corporate-strategy", "count": 1240},
+            {"id": "customer-service-support", "name": "Customer Service / Support", "slug": "customer-service-support", "count": 3450},
+            {"id": "enterprise-resource-planning", "name": "Enterprise Resource Planning", "slug": "enterprise-resource-planning", "count": 890},
+            {"id": "facilities-management", "name": "Facilities Management", "slug": "facilities-management", "count": 1560},
+            {"id": "leasing", "name": "Leasing", "slug": "leasing", "count": 670},
+            {"id": "logistics", "name": "Logistics", "slug": "logistics", "count": 2890},
+            {"id": "office-operations", "name": "Office Operations", "slug": "office-operations", "count": 1670},
+            {"id": "operations", "name": "Operations", "slug": "operations", "count": 4560},
+            {"id": "physical-security", "name": "Physical Security", "slug": "physical-security", "count": 780},
+            {"id": "project-development", "name": "Project Development", "slug": "project-development", "count": 2340},
+            {"id": "quality-management", "name": "Quality Management", "slug": "quality-management", "count": 1890},
+            {"id": "real-estate", "name": "Real Estate", "slug": "real-estate", "count": 2340},
+            {"id": "safety", "name": "Safety", "slug": "safety", "count": 1560},
+            {"id": "store-operations", "name": "Store Operations", "slug": "store-operations", "count": 1240},
+            {"id": "supply-chain", "name": "Supply Chain", "slug": "supply-chain", "count": 2890}
+          ]
+        },
+        {
+          "id": "sales",
+          "name": "Sales",
+          "slug": "sales",
+          "icon": "💼",
+          "keywords": [
+            {"id": "account-management", "name": "Account Management", "slug": "account-management", "count": 2890},
+            {"id": "business-development", "name": "Business Development", "slug": "business-development", "count": 3450},
+            {"id": "channel-sales", "name": "Channel Sales", "slug": "channel-sales", "count": 1240},
+            {"id": "customer-retention-development", "name": "Customer Retention & Development", "slug": "customer-retention-development", "count": 1890},
+            {"id": "customer-success", "name": "Customer Success", "slug": "customer-success", "count": 2340},
+            {"id": "field-outside-sales", "name": "Field / Outside Sales", "slug": "field-outside-sales", "count": 3450},
+            {"id": "inside-sales", "name": "Inside Sales", "slug": "inside-sales", "count": 2890},
+            {"id": "partnerships", "name": "Partnerships", "slug": "partnerships", "count": 1670},
+            {"id": "revenue-operations", "name": "Revenue Operations", "slug": "revenue-operations", "count": 1240},
+            {"id": "sales", "name": "Sales", "slug": "sales", "count": 5670},
+            {"id": "sales-enablement", "name": "Sales Enablement", "slug": "sales-enablement", "count": 1560},
+            {"id": "sales-engineering", "name": "Sales Engineering", "slug": "sales-engineering", "count": 1890},
+            {"id": "sales-operations", "name": "Sales Operations", "slug": "sales-operations", "count": 2340},
+            {"id": "sales-training", "name": "Sales Training", "slug": "sales-training", "count": 890}
+          ]
+        },
+        {
+          "id": "consulting",
+          "name": "Consulting",
+          "slug": "consulting",
+          "icon": "🎯",
+          "keywords": [
+            {"id": "consultant", "name": "Consultant", "slug": "consultant", "count": 4560}
+          ]
+        }
+      ]
+    }
+  }
+}

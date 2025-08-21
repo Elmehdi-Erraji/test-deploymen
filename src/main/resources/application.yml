@@ -1,0 +1,223 @@
+# Default Profile (Development)
+spring:
+  application:
+    name: databank
+
+  datasource:
+    url: jdbc:postgresql://${DB_HOST:databank-db-u37227.vm.elestio.app}:${DB_PORT:25432}/${DB_NAME:postgres}
+    username: ${DB_USERNAME:postgres}
+    password: ${DB_PASSWORD:zr9Rji7W-ebhx-be5Wp4SG}
+    driver-class-name: org.postgresql.Driver
+    hikari:
+      maximum-pool-size: 20
+      minimum-idle: 5
+      idle-timeout: 300000
+      max-lifetime: 1200000
+      connection-timeout: 30000
+
+  jpa:
+    hibernate:
+      ddl-auto: none
+    show-sql: ${DEBUG_MODE:false}
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        show_sql: ${DEBUG_MODE:false}
+        format_sql: true
+        hbm2ddl.import_files_sql_extractor: org.hibernate.tool.hbm2ddl.MultipleLinesSqlCommandExtractor
+        cache.use_second_level_cache: false
+        cache.use_query_cache: false
+        generate_statistics: false
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+  sql:
+    init:
+      mode: never
+
+  servlet:
+    multipart:
+      max-file-size: 100MB
+      max-request-size: 100MB
+
+# Actuator for health checks
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+  endpoint:
+    health:
+      show-details: when-authorized
+  health:
+    db:
+      enabled: true
+
+# JWT Configuration
+jwt:
+  secret: ${JWT_SECRET:j3M*yw5#*nlW&9&DY3cO43izAy#TlZ464fw7SLffhJ1SzXO!sAQdliIKjvAImP&E}
+  expiration: 86400000 # 24 hours
+  refresh-expiration: 604800000 # 7 days
+
+# Application Configuration
+app:
+  export:
+    max-records: ${EXPORT_MAX_RECORDS:50000}
+    default-format: csv
+    temp-file-retention-hours: ${EXPORT_RETENTION_HOURS:24}
+    temp-directory: ${EXPORT_TEMP_DIR:${java.io.tmpdir}/databank-exports}
+  user:
+    default-export-limit: 1000
+    default-enrichment-credits: 100
+  import-config:
+    max-file-size: ${MAX_FILE_SIZE:52428800}
+    max-records-per-import: 500000
+    batch-size: 1000
+    async-processing: true
+    cleanup-old-jobs-days: 30
+    allowed-file-types: ${ALLOWED_FILE_TYPES:"csv,xlsx"}
+    progress-cache-ttl: 3600
+    temp-directory: ${java.io.tmpdir}/databank-imports
+    validation:
+      required-fields: "First Name,Last Name,company"
+      max-errors-per-file: 1000
+  data-quality:
+    min-score-threshold: 0.6
+    auto-enrich-threshold: 0.8
+  rate-limit:
+    requests-per-minute: ${RATE_LIMIT_REQUESTS:100}
+    burst-capacity: 200
+  security:
+    bcrypt-rounds: ${BCRYPT_ROUNDS:12}
+    session-timeout: ${SESSION_TIMEOUT:24h}
+
+# CORS settings
+cors:
+  allowed-origins: ${CORS_ORIGINS:http://localhost:3000,https://databank-gamma.vercel.app}
+  allowed-methods:
+    - GET
+    - POST
+    - PUT
+    - DELETE
+    - OPTIONS
+    - PATCH
+  allowed-headers:
+    - "*"
+  allow-credentials: true
+  max-age: 3600
+
+# Logging
+logging:
+  level:
+    org.databank: ${LOG_LEVEL:DEBUG}
+    org.springframework.security: INFO
+    org.hibernate.SQL: ${LOG_LEVEL:DEBUG}
+    org.hibernate.type.descriptor.sql.BasicBinder: TRACE
+    root: ${LOG_LEVEL:WARN}
+    org.springframework.boot.autoconfigure: WARN
+    org.springframework.web: WARN
+    org.springframework.data: WARN
+    org.springframework.security.web: WARN
+    org.hibernate.type: WARN
+    org.hibernate.engine: WARN
+  pattern:
+    console: "%d{HH:mm:ss} [%level] %logger{20} - %msg%n"
+    file: "%d{yyyy-MM-dd HH:mm:ss} [%level] %logger{36} - %msg%n"
+  file:
+    name: logs/databank.log
+
+# Server configuration
+server:
+  port: ${PORT:8080}
+  address: 0.0.0.0
+
+---
+# Development Profile
+spring:
+  config:
+    activate:
+      on-profile: development
+
+  jpa:
+    show-sql: true
+    properties:
+      hibernate:
+        show_sql: true
+        format_sql: true
+
+logging:
+  level:
+    org.databank: DEBUG
+    org.springframework.security: DEBUG
+    org.springframework.web.cors: DEBUG
+    org.hibernate.SQL: DEBUG
+
+---
+# Production Profile (Docker)
+spring:
+  config:
+    activate:
+      on-profile: production
+
+  datasource:
+    url: jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5432}/${DB_NAME:databank}
+    username: ${DB_USERNAME:databank}
+    password: ${DB_PASSWORD:databank}
+    driver-class-name: org.postgresql.Driver
+    hikari:
+      maximum-pool-size: 15
+      minimum-idle: 3
+      idle-timeout: 300000
+      max-lifetime: 1200000
+      connection-timeout: 30000
+
+  jpa:
+    hibernate:
+      ddl-auto: none
+    show-sql: false
+    properties:
+      hibernate:
+        show_sql: false
+        format_sql: false
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:schema.sql
+      continue-on-error: true
+
+# Production CORS
+cors:
+  allowed-origins: ${CORS_ORIGINS:https://databank-gamma.vercel.app}
+
+logging:
+  level:
+    org.databank: INFO
+    org.springframework.security: INFO
+    org.hibernate.SQL: WARN
+    root: INFO
+
+# Optimizations for production
+app:
+  import-config:
+    max-file-size: ${MAX_FILE_SIZE:20971520}  # Uses env var, defaults to 20MB in bytes
+    batch-size: 500
+    cleanup-old-jobs-days: 7
+    async-processing: true
+
+jwt:
+  secret: ${JWT_SECRET}
+
+---
+# Test Profile
+spring:
+  config:
+    activate:
+      on-profile: test
+
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    database-platform: org.hibernate.dialect.H2Dialect
+
+app:
+  import-config:
+    max-file-size: 1048576  # 1MB for testing
+    batch-size: 10

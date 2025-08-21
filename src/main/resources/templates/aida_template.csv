@@ -1,0 +1,9 @@
+company,Province,Last Balance Sheet Published,"Revenue
+thousands EUR
+Last Year.",Employees Registered,Partita IVA,Industry,URL,Company Linkedin URL,Company EMAIL,Company Phone Number,First Name,Last Name,Job Title,Linkedin URL,Email,Phone Number,Location
+YOUR COMPANY S.R.L.,Milano,31/12/2023,"1,500,000",50,12345678901,Your Industry,https://yourcompany.com,https://linkedin.com/company/your-company,info@yourcompany.com,+39 02 1234567,Mario,Rossi,CEO,https://linkedin.com/in/mariorossi,mario.rossi@yourcompany.com,+39 331 1234567,Milano
+,,,,,,,,,,,Giulia,Bianchi,CTO,https://linkedin.com/in/giuliabianchi,giulia.bianchi@yourcompany.com,+39 331 2345678,Milano
+,,,,,,,,,,,Francesco,Verdi,Sales Manager,https://linkedin.com/in/francescoverdi,francesco.verdi@yourcompany.com,+39 331 3456789,Roma
+ANOTHER COMPANY S.P.A.,Roma,31/12/2023,"2,800,000",120,98765432109,Another Industry,https://anothercompany.it,https://linkedin.com/company/another-company,contact@anothercompany.it,+39 06 9876543,Elena,Ferrari,Managing Director,https://linkedin.com/in/elenaferrari,elena.ferrari@anothercompany.it,+39 332 1234567,Roma
+,,,,,,,,,,,Marco,Costa,Operations Manager,https://linkedin.com/in/marcocosta,marco.costa@anothercompany.it,+39 332 2345678,Roma
+,,,,,,,,,,,Sofia,Ricci,Marketing Director,https://linkedin.com/in/sofiaricci,sofia.ricci@anothercompany.it,+39 332 3456789,Milano

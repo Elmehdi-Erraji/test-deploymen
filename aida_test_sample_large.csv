@@ -1,0 +1,70 @@
+company,Province,Last Balance Sheet Published,"Revenue
+thousands EUR
+Last Year.",Employees Registered,Partita IVA,Industry,URL,Company Linkedin URL,Company EMAIL,Company Phone Number,First Name,Last Name,Job Title,Linkedin URL,Email,Phone Number,Location
+TECH INNOVATIONS S.R.L.,Milano,31/12/2023,"15,500,000",250,12345678901,Information Technology,https://techinnovations.it,https://linkedin.com/company/tech-innovations,info@techinnovations.it,+39 02 1234567,Marco,Rossi,CEO,https://linkedin.com/in/marcorossi,marco.rossi@techinnovations.it,+39 331 1234567,Milano
+,,,,,,,,,,,Giuseppe,Verdi,CTO,https://linkedin.com/in/giuseppeverdi,giuseppe.verdi@techinnovations.it,+39 331 2345678,Milano
+,,,,,,,,,,,Francesca,Bianchi,Head of Engineering,https://linkedin.com/in/francescabianchi,francesca.bianchi@techinnovations.it,+39 331 3456789,Milano
+,,,,,,,,,,,Alessandro,Ferrari,Lead Developer,https://linkedin.com/in/alessandroferrari,alessandro.ferrari@techinnovations.it,+39 331 4567890,Milano
+,,,,,,,,,,,Sofia,Romano,Product Manager,https://linkedin.com/in/sofiaromano,sofia.romano@techinnovations.it,+39 331 5678901,Milano
+,,,,,,,,,,,Luca,Conti,DevOps Engineer,https://linkedin.com/in/lucaconti,luca.conti@techinnovations.it,+39 331 6789012,Milano
+,,,,,,,,,,,Elena,Ricci,UI/UX Designer,https://linkedin.com/in/elenaricci,elena.ricci@techinnovations.it,+39 331 7890123,Milano
+,,,,,,,,,,,Davide,Moretti,Sales Director,https://linkedin.com/in/davidemoretti,davide.moretti@techinnovations.it,+39 331 8901234,Milano
+,,,,,,,,,,,Giulia,Esposito,Marketing Manager,https://linkedin.com/in/giuliaesposito,giulia.esposito@techinnovations.it,+39 331 9012345,Milano
+,,,,,,,,,,,Roberto,Gallo,HR Manager,https://linkedin.com/in/robertogallo,roberto.gallo@techinnovations.it,+39 331 0123456,Milano
+FASHION DESIGN ITALIA S.P.A.,Firenze,31/12/2023,"28,700,000",450,98765432109,Fashion & Luxury,https://fashiondesignitalia.com,https://linkedin.com/company/fashion-design-italia,contact@fashiondesignitalia.com,+39 055 9876543,Isabella,Medici,Creative Director,https://linkedin.com/in/isabellamedici,isabella.medici@fashiondesignitalia.com,+39 332 1234567,Firenze
+,,,,,,,,,,,Lorenzo,Bruni,Brand Manager,https://linkedin.com/in/lorenzobruni,lorenzo.bruni@fashiondesignitalia.com,+39 332 2345678,Firenze
+,,,,,,,,,,,Valentina,Santoro,Head of Design,https://linkedin.com/in/valentinasantoro,valentina.santoro@fashiondesignitalia.com,+39 332 3456789,Firenze
+,,,,,,,,,,,Matteo,Colombo,Production Manager,https://linkedin.com/in/matteocolombo,matteo.colombo@fashiondesignitalia.com,+39 332 4567890,Firenze
+,,,,,,,,,,,Chiara,Rinaldi,Retail Director,https://linkedin.com/in/chiararinaldi,chiara.rinaldi@fashiondesignitalia.com,+39 332 5678901,Firenze
+,,,,,,,,,,,Andrea,Pellegrini,E-commerce Manager,https://linkedin.com/in/andreapellegrini,andrea.pellegrini@fashiondesignitalia.com,+39 332 6789012,Firenze
+,,,,,,,,,,,Serena,Caruso,PR Manager,https://linkedin.com/in/serenacaruso,serena.caruso@fashiondesignitalia.com,+39 332 7890123,Milano
+,,,,,,,,,,,Fabio,De Luca,CFO,https://linkedin.com/in/fabiode,fabio.deluca@fashiondesignitalia.com,+39 332 8901234,Firenze
+AUTOMOTIVE PARTS EUROPA S.R.L.,Torino,31/12/2023,"42,300,000",680,11223344556,Automotive Manufacturing,https://autopartseuropa.it,https://linkedin.com/company/autoparts-europa,sales@autopartseuropa.it,+39 011 5555555,Giovanni,Agnelli,CEO,https://linkedin.com/in/giovanniagnelli,giovanni.agnelli@autopartseuropa.it,+39 333 1111111,Torino
+,,,,,,,,,,,Maria,Fiat,COO,https://linkedin.com/in/mariafiat,maria.fiat@autopartseuropa.it,+39 333 2222222,Torino
+,,,,,,,,,,,Carlo,Lancia,Head of Manufacturing,https://linkedin.com/in/carlolancia,carlo.lancia@autopartseuropa.it,+39 333 3333333,Torino
+,,,,,,,,,,,Anna,Alfa,Quality Manager,https://linkedin.com/in/annaalfa,anna.alfa@autopartseuropa.it,+39 333 4444444,Torino
+,,,,,,,,,,,Paolo,Maserati,R&D Director,https://linkedin.com/in/paolomaserati,paolo.maserati@autopartseuropa.it,+39 333 5555555,Torino
+,,,,,,,,,,,Laura,Ferrari,Supply Chain Manager,https://linkedin.com/in/lauraferrari,laura.ferrari@autopartseuropa.it,+39 333 6666666,Torino
+,,,,,,,,,,,Stefano,Iveco,Sales Manager,https://linkedin.com/in/stefanoiveco,stefano.iveco@autopartseuropa.it,+39 333 7777777,Torino
+,,,,,,,,,,,Francesca,Pininfarina,Design Director,https://linkedin.com/in/francescapininfarina,francesca.pininfarina@autopartseuropa.it,+39 333 8888888,Torino
+,,,,,,,,,,,Michele,Bertone,Engineering Manager,https://linkedin.com/in/michelebertone,michele.bertone@autopartseuropa.it,+39 333 9999999,Torino
+FINTECH SOLUTIONS S.R.L.,Roma,31/12/2023,"8,900,000",95,55667788990,Financial Technology,https://fintechsolutions.com,https://linkedin.com/company/fintech-solutions,hello@fintechsolutions.com,+39 06 7777777,Elena,Draghi,Founder & CEO,https://linkedin.com/in/elenadraghi,elena.draghi@fintechsolutions.com,+39 334 1234567,Roma
+,,,,,,,,,,,Marco,Banfi,CTO,https://linkedin.com/in/marcobanfi,marco.banfi@fintechsolutions.com,+39 334 2345678,Roma
+,,,,,,,,,,,Giulia,Monti,Head of Product,https://linkedin.com/in/giuliamonti,giulia.monti@fintechsolutions.com,+39 334 3456789,Roma
+,,,,,,,,,,,Alessandro,Visco,Risk Manager,https://linkedin.com/in/alessandrovisco,alessandro.visco@fintechsolutions.com,+39 334 4567890,Roma
+,,,,,,,,,,,Sofia,Panetta,Compliance Officer,https://linkedin.com/in/sofiapanetta,sofia.panetta@fintechsolutions.com,+39 334 5678901,Roma
+,,,,,,,,,,,Davide,Saccomanni,Data Scientist,https://linkedin.com/in/davidesaccomanni,davide.saccomanni@fintechsolutions.com,+39 334 6789012,Roma
+,,,,,,,,,,,Chiara,Ciampi,UX Designer,https://linkedin.com/in/chiaraciampi,chiara.ciampi@fintechsolutions.com,+39 334 7890123,Roma
+,,,,,,,,,,,Luca,Prodi,Business Development,https://linkedin.com/in/lucaprodi,luca.prodi@fintechsolutions.com,+39 334 8901234,Roma
+CONSULTING GROUP ITALIA S.R.L.,Bologna,31/12/2023,"12,400,000",180,22334455667,Management Consulting,https://consultinggroupitalia.com,https://linkedin.com/company/consulting-group-italia,info@consultinggroupitalia.com,+39 051 8888888,Matteo,Renzi,Managing Partner,https://linkedin.com/in/matteorenzi,matteo.renzi@consultinggroupitalia.com,+39 335 1111111,Bologna
+,,,,,,,,,,,Sara,Berlusconi,Senior Partner,https://linkedin.com/in/saraberlusconi,sara.berlusconi@consultinggroupitalia.com,+39 335 2222222,Bologna
+,,,,,,,,,,,Antonio,Salvini,Strategy Director,https://linkedin.com/in/antoniosalvini,antonio.salvini@consultinggroupitalia.com,+39 335 3333333,Bologna
+,,,,,,,,,,,Giorgia,Meloni,Operations Director,https://linkedin.com/in/giorgiameloni,giorgia.meloni@consultinggroupitalia.com,+39 335 4444444,Bologna
+,,,,,,,,,,,Luigi,Di Maio,Digital Transformation Lead,https://linkedin.com/in/luigidimaio,luigi.dimaio@consultinggroupitalia.com,+39 335 5555555,Bologna
+,,,,,,,,,,,Virginia,Raggi,Change Management Lead,https://linkedin.com/in/virginiaraggi,virginia.raggi@consultinggroupitalia.com,+39 335 6666666,Bologna
+,,,,,,,,,,,Nicola,Zingaretti,Senior Consultant,https://linkedin.com/in/nicolazingaretti,nicola.zingaretti@consultinggroupitalia.com,+39 335 7777777,Bologna
+,,,,,,,,,,,Enrico,Letta,Principal Consultant,https://linkedin.com/in/enricoletta,enrico.letta@consultinggroupitalia.com,+39 335 8888888,Bologna
+ENERGY SOLUTIONS S.P.A.,Napoli,31/12/2023,"35,600,000",520,33445566778,Renewable Energy,https://energysolutions.it,https://linkedin.com/company/energy-solutions,contact@energysolutions.it,+39 081 9999999,Vincenzo,De Luca,CEO,https://linkedin.com/in/vincenzodeluca,vincenzo.deluca@energysolutions.it,+39 336 1111111,Napoli
+,,,,,,,,,,,Carla,Ruocco,CTO,https://linkedin.com/in/carlaruocco,carla.ruocco@energysolutions.it,+39 336 2222222,Napoli
+,,,,,,,,,,,Roberto,Fico,Operations Director,https://linkedin.com/in/robertofico,roberto.fico@energysolutions.it,+39 336 3333333,Napoli
+,,,,,,,,,,,Lucia,Azzolina,Engineering Manager,https://linkedin.com/in/luciaazzolina,lucia.azzolina@energysolutions.it,+39 336 4444444,Napoli
+,,,,,,,,,,,Alfonso,Bonafede,Legal Director,https://linkedin.com/in/alfonsobonafede,alfonso.bonafede@energysolutions.it,+39 336 5555555,Napoli
+,,,,,,,,,,,Paola,Taverna,HR Director,https://linkedin.com/in/paolataverna,paola.taverna@energysolutions.it,+39 336 6666666,Napoli
+,,,,,,,,,,,Sergio,Costa,Environmental Manager,https://linkedin.com/in/sergiocosta,sergio.costa@energysolutions.it,+39 336 7777777,Napoli
+,,,,,,,,,,,Laura,Castelli,CFO,https://linkedin.com/in/lauracastelli,laura.castelli@energysolutions.it,+39 336 8888888,Napoli
+PHARMACEUTICAL RESEARCH S.R.L.,Verona,31/12/2023,"18,200,000",320,44556677889,Pharmaceutical,https://pharmaresearch.it,https://linkedin.com/company/pharma-research,info@pharmaresearch.it,+39 045 1111111,Giulio,Gallera,CEO,https://linkedin.com/in/giuliogallera,giulio.gallera@pharmaresearch.it,+39 337 1111111,Verona
+,,,,,,,,,,,Alessia,Rotta,Head of Research,https://linkedin.com/in/alessiarotta,alessia.rotta@pharmaresearch.it,+39 337 2222222,Verona
+,,,,,,,,,,,Francesco,Boccia,Clinical Director,https://linkedin.com/in/francescoboccia,francesco.boccia@pharmaresearch.it,+39 337 3333333,Verona
+,,,,,,,,,,,Mariarosaria,Rossi,Lab Manager,https://linkedin.com/in/mariarosariarossi,mariarosaria.rossi@pharmaresearch.it,+39 337 4444444,Verona
+,,,,,,,,,,,Stefano,Patuanelli,Regulatory Affairs,https://linkedin.com/in/stefanopatuanelli,stefano.patuanelli@pharmaresearch.it,+39 337 5555555,Verona
+,,,,,,,,,,,Nunzia,Catalfo,Quality Assurance,https://linkedin.com/in/nunziacatalfo,nunzia.catalfo@pharmaresearch.it,+39 337 6666666,Verona
+,,,,,,,,,,,Luciana,Lamorgese,Business Development,https://linkedin.com/in/lucianalamorgese,luciana.lamorgese@pharmaresearch.it,+39 337 7777777,Verona
+,,,,,,,,,,,Lorenzo,Guerini,International Sales,https://linkedin.com/in/lorenzoguerini,lorenzo.guerini@pharmaresearch.it,+39 337 8888888,Verona
+FOOD & BEVERAGE ITALIA S.P.A.,Parma,31/12/2023,"52,800,000",750,66778899001,Food & Beverage,https://foodbeverageitalia.com,https://linkedin.com/company/food-beverage-italia,sales@foodbeverageitalia.com,+39 0521 2222222,Gian Marco,Centinaio,CEO,https://linkedin.com/in/gianmarcocentinaio,gianmarco.centinaio@foodbeverageitalia.com,+39 338 1111111,Parma
+,,,,,,,,,,,Teresa,Bellanova,COO,https://linkedin.com/in/teresabellanova,teresa.bellanova@foodbeverageitalia.com,+39 338 2222222,Parma
+,,,,,,,,,,,Ettore,Rosato,Production Director,https://linkedin.com/in/ettorerosato,ettore.rosato@foodbeverageitalia.com,+39 338 3333333,Parma
+,,,,,,,,,,,Maria Elena,Boschi,Marketing Director,https://linkedin.com/in/mariaelenaboschi,mariaelena.boschi@foodbeverageitalia.com,+39 338 4444444,Parma
+,,,,,,,,,,,Davide,Faraone,Export Manager,https://linkedin.com/in/davidefaraone,davide.faraone@foodbeverageitalia.com,+39 338 5555555,Parma
+,,,,,,,,,,,Simona,Malpezzi,Quality Manager,https://linkedin.com/in/simonamalpezzi,simona.malpezzi@foodbeverageitalia.com,+39 338 6666666,Parma
+,,,,,,,,,,,Andrea,Orlando,Supply Chain Director,https://linkedin.com/in/andreaorlando,andrea.orlando@foodbeverageitalia.com,+39 338 7777777,Parma
+,,,,,,,,,,,Chiara,Gribaudo,Sustainability Manager,https://linkedin.com/in/chiaragribaudo,chiara.gribaudo@foodbeverageitalia.com,+39 338 8888888,Parma

@@ -1,0 +1,10 @@
+firstName,lastName,companyName,company,Province,Last Balance Sheet Published,Revenue
+thousands EUR
+Last Year.,Employees Registered,Partita IVA,Industry,Keywords,URL,Company Linkedin URL,Company EMAIL,Company Phone Number,First Name,Last Name,Job Title,Linkedin URL,Email,Phone Number,Location
+Mario,Rossi,TECH SOLUTIONS S.R.L.,TECH SOLUTIONS S.R.L.,Milano,31/12/2023,"1,250,000",50,12345678901,Information Technology,Software Development SaaS Cloud,https://techsolutions.com,https://linkedin.com/company/tech-solutions,info@techsolutions.com,+39 02 1234567,Mario,Rossi,CEO,https://linkedin.com/in/mariorossi,mario.rossi@techsolutions.com,+39 331 1234567,Milano
+Laura,Bianchi,TECH SOLUTIONS S.R.L.,,,,,,,,,,,,Laura,Bianchi,CTO,https://linkedin.com/in/laurabianchi,laura.bianchi@techsolutions.com,+39 331 2345678,Milano
+Francesco,Verdi,TECH SOLUTIONS S.R.L.,,,,,,,,,,,,Francesco,Verdi,Sales Manager,https://linkedin.com/in/francescoverdi,francesco.verdi@techsolutions.com,+39 331 3456789,Roma
+Giulia,Neri,MARKETING AGENCY S.R.L.,MARKETING AGENCY S.R.L.,Roma,31/12/2023,"850,000",25,98765432109,Marketing & Advertising,Digital Marketing Social Media,https://marketingagency.it,https://linkedin.com/company/marketing-agency,contact@marketingagency.it,+39 06 9876543,Giulia,Neri,Creative Director,https://linkedin.com/in/giulianeri,giulia.neri@marketingagency.it,+39 332 9876543,Roma
+Marco,Ferrari,MARKETING AGENCY S.R.L.,,,,,,,,,,,,Marco,Ferrari,Account Manager,https://linkedin.com/in/marcoferrari,marco.ferrari@marketingagency.it,+39 332 8765432,Roma
+Sofia,Costa,CONSULTING GROUP S.R.L.,CONSULTING GROUP S.R.L.,Torino,31/12/2023,"2,100,000",75,11122233344,Business Consulting,Management Consulting Strategy,https://consultinggroup.com,https://linkedin.com/company/consulting-group,info@consultinggroup.com,+39 011 5555555,Sofia,Costa,Managing Partner,https://linkedin.com/in/sofiacosta,sofia.costa@consultinggroup.com,+39 333 5555555,Torino
+Alessandro,Bruno,CONSULTING GROUP S.R.L.,,,,,,,,,,,,Alessandro,Bruno,Senior Consultant,https://linkedin.com/in/alessandrobruno,alessandro.bruno@consultinggroup.com,+39 333 6666666,Milano

@@ -1,0 +1,6 @@
+company,Province,Last Balance Sheet Published,"Revenue
+thousands EUR
+Last Year.",Employees Registered,Partita IVA,Industry,Keywords,URL,Company Linkedin URL,Company EMAIL,Company Phone Number,First Name,Last Name,Job Title,Linkedin URL,Email,Phone Number,Location
+Example Company S.P.A.,Milano,31/12/2023,"1,500,000",250,12345678901,Technology,AI Software Cloud,https://example.com,https://linkedin.com/company/example,info@example.com,+39 02 123456,John,Doe,CEO,https://linkedin.com/in/johndoe,john.doe@example.com,+39 333 1234567,Milano
+,,,,,,,,,,,Jane,Smith,CTO,https://linkedin.com/in/janesmith,jane.smith@example.com,+39 333 7654321,Milano,
+,,,,,,,,,,,Marco,Rossi,Head of Sales,https://linkedin.com/in/marcorossi,marco.rossi@example.com,+39 333 1111222,Roma,
